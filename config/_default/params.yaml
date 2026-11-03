@@ -15,7 +15,7 @@ hugoblox:
     # Display name shown in navbar and general site display
     name: "Nora Amama-BenHassun"
     # Optional: Browser tab title (defaults to name if not set)
-    # site_title: "Your Name | Research"
+    site_title: "Nora Amama-BenHassun (Nora Amama Ben Hassun)"
     # Optional: Legal/copyright entity (defaults to name if not set)
     # organization: "Your Full Legal Name"
 
@@ -63,8 +63,8 @@ marketing:
   seo:
     site_type: Person
     local_business_type: ''
-    description: 'The highly-customizable Hugo Academic theme powered by Hugo Blox Builder. Easily create your personal academic website.'
-    twitter: 'BuildLore'
+    description: 'Nora Amama-BenHassun (also Nora Amama Ben Hassun), PhD candidate in Statistics and Operations Research at UPC, researching the validation of synthetic tabular data.'
+    twitter: ''
     llm:
       allow:
         - /

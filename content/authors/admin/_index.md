@@ -23,7 +23,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Ph.D. Candidate in Statistics and Operation Research (UPC)
+role: Ph.D. Candidate in Statistics and Operations Research (UPC)
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -220,7 +220,7 @@ awards:
       Awarded the Best Idea prize (€1500) for a project aimed at optimizing the disease detection process to enhance the performance of the health system. [Video](https://www.youtube.com/watch?v=AHA4UV6cV_c)
 ---
 
-I am a statistician and PhD candidate in Statistics and Operations Research at the Department of Statistics and Operations Research of the [Universitat Politècnica de Catalunya - BarcelonaTech (UPC)](https://www.upc.edu/en?set_language=en), and a member of the research group [GRBIO](https://grbio.upc.edu/en). I specializing in the **validation of synthetic tabular data**. 
+I am Nora Amama-BenHassun (Nora Amama Ben Hassun), a statistician and PhD candidate in Statistics and Operations Research at the Department of Statistics and Operations Research of the [Universitat Politècnica de Catalunya - BarcelonaTech (UPC)](https://www.upc.edu/en?set_language=en), and a member of the research group [GRBIO](https://grbio.upc.edu/en). I specialize in the **validation of synthetic tabular data**.
 
 With a strong academic foundation from the joint UB–UPC program and research conducted within the [IDEAI-UPC center](https://ideai.upc.edu/en) in collaboration with [Siemens Energy](https://www.siemens-energy.com/global/en/home.html), my work focuses on developing statistical methodologies that ensure **data resemblance, utility, and privacy**. 
 
