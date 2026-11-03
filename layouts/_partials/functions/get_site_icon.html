@@ -1,0 +1,6 @@
+{{/* Use Nora's author portrait for the favicon and Apple touch icon. */}}
+{{ $size := . | default 32 }}
+{{ $author := site.GetPage "authors/admin" }}
+{{ $portrait := $author.Resources.GetMatch "avatar*" }}
+{{ $icon := $portrait.Fill (printf "%dx%d Center png" (int $size) (int $size)) }}
+{{ return (dict "resource" $icon "type" "image/png" "is_svg" false) }}
