@@ -224,6 +224,6 @@ awards:
 
 I'm Nora Amama-BenHassun (Nora Amama Ben Hassun), a statistician finishing my PhD in Statistics and Operations Research at the [Universitat Politècnica de Catalunya (UPC)](https://www.upc.edu/en?set_language=en) in Barcelona, in the research group [GRBIO](https://grbio.upc.edu/en). I build statistical tests to decide whether **synthetic data can be trusted** in place of sensitive data, covering resemblance, utility and privacy. My work includes research with **Georgetown University** and an open-source R package for synthetic data validation.
 
-While studying for my bachelor's and master's degrees, I also worked in industry: building R Shiny tools for pharmaceutical laboratories at Datancia, survey research at YouGov and risk analytics at Cofidis.
+While studying for my bachelor's and master's degrees, I also worked in industry: building R Shiny tools for pharmaceutical laboratories at Datancia (client: Werfen), survey research at YouGov and risk analytics at Cofidis.
 
 I'm especially interested in data privacy, AI governance and applied statistics in health and energy, but I enjoy research in any field and love learning new ones. **I'm open to research and data science roles and internships anywhere in the world from June 2027.**
