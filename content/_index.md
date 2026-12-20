@@ -41,11 +41,13 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-         My research focuses on the validation of synthetic tabular data from a statistical perspective. I work on evaluating and comparing existing validation metrics, establishing guidelines for their correct use, and developing new measures that better capture the relationship between utility and privacy.
-         
-         A key part of my work involves exploring the full landscape of quality assessments in the synthetic data validation pipeline, including resemblance, utility, privacy, and their inherent trade-offs. My goal is to contribute to a rigorous, well-defined framework that helps researchers and practitioners evaluate synthetic data safely, effectively, and transparently.
+        Synthetic data let organisations share sensitive data safely, but only if they truly resemble the original. My PhD makes that check rigorous:
 
-         👉 Feel free to reach out — I love connecting with researchers and practitioners!  
+        1. **Auditing popular resemblance metrics** (pMSE, SPECKS, PO50) as formal statistical tests.
+        2. **Combining marginal and classifier-based tests** into one calibrated procedure, so no type of distortion slips through.
+        3. **Equivalence testing**, to show positively that synthetic data are close enough to the original.
+
+        👉 Feel free to reach out: I love connecting with researchers and practitioners!
     design:
       columns: '1'
   - block: collection
