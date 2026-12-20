@@ -1,5 +1,5 @@
 ---
-title: "Volunteering at the MDI Summer Institute — in the GRBIO newsletter"
+title: "Volunteering at the MDI Summer Institute: in the GRBIO newsletter"
 date: 2026-07-24
 summary: "The GRBIO newsletter featured my volunteering at the MDI Summer Institute on Privacy Enhancing Technologies for Education Data, Washington DC, 22–24 June 2026."
 tags: [newsletter]
