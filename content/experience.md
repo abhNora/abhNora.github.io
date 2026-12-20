@@ -18,6 +18,32 @@ sections:
       date_format: 'January 2006'
       # Education or Experience section first?
       is_education_first: false
+  - block: collection
+    id: stays
+    content:
+      title: Research stays & visits
+      text: ''
+      count: 0
+      filters:
+        folders:
+          - stays
+      sort_by: Date
+      sort_ascending: false
+    design:
+      view: date-title-summary
+  - block: collection
+    id: attended
+    content:
+      title: Conferences attended
+      text: ''
+      count: 0
+      filters:
+        folders:
+          - attended
+      sort_by: Date
+      sort_ascending: false
+    design:
+      view: date-title-summary
   - block: resume-skills
     content:
       title: Skills & Hobbies

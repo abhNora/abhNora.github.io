@@ -15,9 +15,13 @@ sections:
       username: admin
       text: ''
       # Show a call-to-action button under your biography? (optional)
-      button:
-        text: Download CV
-        url: uploads/resume.pdf
+      # Two CV downloads (handled by layouts/_partials/hbx/blocks/resume-biography-3/block.html)
+      buttons:
+        - text: Download academic CV
+          url: uploads/resume.pdf
+        # No url yet: shows as a 'coming soon' button until the 1-page resume is uploaded
+        - text: Resume (1 page)
+          url: ''
       headings:
         about: ''
         education: ''
@@ -44,27 +48,20 @@ sections:
          👉 Feel free to reach out — I love connecting with researchers and practitioners!  
     design:
       columns: '1'
-  #- block: collection
-  #  id: papers
-  #  content:
-  #    title: Featured Publications
-  #    filters:
-  #      folders:
-  #        - publications
-  #      featured_only: true
-  #  design:
-  #    view: article-grid
-  #    columns: 2
-  #- block: collection
-  #  content:
-  #    title: Recent Publications
-  #    text: ''
-  #    filters:
-  #      folders:
-  #        - publications
-  #      exclude_featured: false
-  #  design:
-  #    view: citation
+  - block: collection
+    id: papers
+    content:
+      title: Publications & Software
+      text: ''
+      count: 0
+      filters:
+        folders:
+          - publications
+      # Order set by `weight` in each publication: published first, then under review, in preparation, software
+      sort_by: Weight
+      sort_ascending: true
+    design:
+      view: citation
   - block: collection
     id: talks
     content:
@@ -79,28 +76,24 @@ sections:
     content:
       title: Recent News
       subtitle: ''
-      text: ''
-      # Page type to display. E.g. post, talk, publication...
-      page_type: blog
-      # Choose how many pages you would like to display (0 = all pages)
-      count: 10
-      # Filter on criteria
+      text: 'The latest updates from across the site: talks, research stays and projects. Papers are listed above.'
+      # Every dated page in these folders feeds the news automatically, newest first.
+      count: 2
       filters:
-        author: ''
-        category: ''
-        tag: ''
-        exclude_featured: false
-        exclude_future: false
-        exclude_past: false
-        publication_type: ''
-      # Choose how many pages you would like to offset by
-      offset: 0
-      # Page order: descending (desc) or ascending (asc) date.
-      order: desc
+        folders:
+          - stays
+          - events
+          - attended
+          - personal-projects
+          - projects
+      sort_by: Date
+      sort_ascending: false
+      archive:
+        enable: true
+        text: See all news
+        link: news/
     design:
-      # Choose a layout view
-      view: card
-      # Reduce spacing
+      view: date-title-summary
       spacing:
         padding: [0, 0, 0, 0]
   - block: markdown
@@ -108,7 +101,11 @@ sections:
     content:
       title: Contact
       text: |-
-        📧 <a href="mailto:nora.amama@upc.edu">nora.amama@upc.edu</a><br>
+        📧 <a href="mailto:nora.amama@upc.edu?subject=Hello%20Nora">nora.amama@upc.edu</a>
+        <span class="text-sm">· write from
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nora.amama@upc.edu&su=Hello%20Nora" target="_blank" rel="noopener">Gmail</a> ·
+        <a href="https://outlook.office.com/mail/deeplink/compose?to=nora.amama@upc.edu&subject=Hello%20Nora" target="_blank" rel="noopener">Outlook</a> ·
+        <button type="button" onclick="navigator.clipboard.writeText('nora.amama@upc.edu').then(()=>{this.textContent='Copied ✓'})" class="underline">Copy address</button></span><br>
         📍 Carrer de Jordi Girona, 1-3, 08034 Barcelona, Spain
     design:
       columns: '1'
