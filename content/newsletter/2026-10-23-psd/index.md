@@ -1,5 +1,5 @@
 ---
-title: "Nora at PSD 2026 — in the GRBIO newsletter"
+title: "Nora at PSD 2026: in the GRBIO newsletter"
 date: 2026-10-23
 summary: "The GRBIO newsletter featured my participation in PSD 2026 (Privacy in Statistical Databases) in Cádiz, 30 September – 2 October 2026."
 tags: [newsletter]
