@@ -1,5 +1,5 @@
 ---
-title: ideaVilafranca 2022 — Best Idea prize
+title: "ideaVilafranca 2022: Best Idea prize"
 date: 2022-10-01
 summary: My own project to optimise the disease-detection process and ease the load on the health system won the €1,500 Best Idea prize at the ideaVilafranca competition.
 links:
