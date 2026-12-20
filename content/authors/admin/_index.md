@@ -81,7 +81,7 @@ work:
     icon: ''
     date_start: 2021-10-01
     date_end: '2024-07-29'
-  - position: Data Analyst Intern
+  - position: Data Analyst (Intern & Full-Time)
     company_name: Datancia
     company_url: 'https://www.datancia.com/'
     icon: ''
