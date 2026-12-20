@@ -7,3 +7,5 @@ tags: [conference]
 ---
 
 I attended **Privacy in Statistical Databases (PSD 2026)** in **Cádiz, Spain**, from 30 September to 2 October 2026. I went to learn about current research on statistical disclosure control, privacy and synthetic data, and to build connections with researchers working in these areas.
+
+[Featured in the GRBIO newsletter](http://eepurl.com/bBlLMiV5Gw).
