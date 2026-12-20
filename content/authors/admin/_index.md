@@ -222,8 +222,8 @@ awards:
       Awarded the Best Idea prize (€1500) for a project aimed at optimizing the disease detection process to enhance the performance of the health system. [Video](https://www.youtube.com/watch?v=AHA4UV6cV_c)
 ---
 
-I am Nora Amama-BenHassun (Nora Amama Ben Hassun), a statistician and PhD candidate in Statistics and Operations Research at the Department of Statistics and Operations Research of the [Universitat Politècnica de Catalunya - BarcelonaTech (UPC)](https://www.upc.edu/en?set_language=en), and a member of the research group [GRBIO](https://grbio.upc.edu/en). I specialize in the **validation of synthetic tabular data**.
+I'm Nora Amama-BenHassun (Nora Amama Ben Hassun), a statistician finishing my PhD in Statistics and Operations Research at the [Universitat Politècnica de Catalunya (UPC)](https://www.upc.edu/en?set_language=en) in Barcelona, in the research group [GRBIO](https://grbio.upc.edu/en). I build statistical tests to decide whether **synthetic data can be trusted** in place of sensitive data, covering resemblance, utility and privacy. My work includes research with **Georgetown University** and an open-source R package for synthetic data validation.
 
-With a strong academic foundation from the joint UB–UPC program and research conducted within the [IDEAI-UPC center](https://ideai.upc.edu/en) in collaboration with [Siemens Energy](https://www.siemens-energy.com/global/en/home.html), my work focuses on developing statistical methodologies that ensure **data resemblance, utility, and privacy**. 
+While studying for my bachelor's and master's degrees, I also worked in industry: building R Shiny tools for pharmaceutical laboratories at Datancia, survey research at YouGov and risk analytics at Cofidis.
 
-I have experience in R and Python development, R Shiny applications, survey analytics, risk modelling, and applied statistical methods across health, biomedical, and industry contexts. I am passionate about creating rigorous, reproducible solutions and applying quantitative methods to real-world challenges.
+I'm especially interested in data privacy, AI governance and applied statistics in health and energy, but I enjoy research in any field and love learning new ones. **I'm open to research and data science roles and internships anywhere in the world from June 2027.**
