@@ -51,32 +51,64 @@ sections:
   - block: collection
     id: papers
     content:
-      title: Publications & Software
+      title: Publications
       text: ''
-      count: 0
+      # Main publications on the homepage; the full list is on the Publications page.
+      count: 4
       filters:
         folders:
           - publications
-      # Order set by `weight` in each publication: published first, then under review, in preparation, software
+      # Order set by `weight` in each publication: published first, then under review, then in preparation
       sort_by: Weight
       sort_ascending: true
+      archive:
+        enable: true
+        text: See all publications
+        link: publications/
     design:
       view: citation
   - block: collection
+    id: software
+    content:
+      title: Software
+      subtitle: R packages & Shiny apps
+      text: ''
+      count: 4
+      filters:
+        folders:
+          - software
+      sort_by: Date
+      sort_ascending: false
+      archive:
+        enable: true
+        text: See all software
+        link: software/
+    design:
+      view: date-title-summary
+  - block: collection
     id: talks
     content:
-      title: Recent & Upcoming Talks
+      title: Recent Talks
+      text: ''
+      # Most recent talks on the homepage; the full list is on the Talks page.
+      count: 3
       filters:
         folders:
           - events
+      sort_by: Date
+      sort_ascending: false
+      archive:
+        enable: true
+        text: See all talks
+        link: events/
     design:
-      view: card
+      view: date-title-summary
   - block: collection
     id: news
     content:
       title: Recent News
       subtitle: ''
-      text: 'The latest updates from across the site: talks, research stays and projects. Papers are listed above.'
+      text: 'The latest updates from across the site: talks, research stays, events, newsletter mentions and projects.'
       # Every dated page in these folders feeds the news automatically, newest first.
       count: 2
       filters:
@@ -84,6 +116,7 @@ sections:
           - stays
           - events
           - attended
+          - newsletter
           - personal-projects
           - projects
       sort_by: Date

@@ -17,6 +17,7 @@ sections:
           - stays
           - events
           - attended
+          - newsletter
           - publications
           - personal-projects
           - projects

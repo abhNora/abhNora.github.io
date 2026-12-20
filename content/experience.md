@@ -34,7 +34,7 @@ sections:
   - block: collection
     id: attended
     content:
-      title: Conferences attended
+      title: Conferences & events
       text: ''
       count: 0
       filters:
@@ -44,6 +44,14 @@ sections:
       sort_ascending: false
     design:
       view: date-title-summary
+  - block: markdown
+    id: societies
+    content:
+      title: Professional societies
+      text: |-
+        Member since 2025 of the [Royal Statistical Society (RSS)](https://rss.org.uk/), the [BIOSTATNET Network](https://biostatnet.com/en/), the [Sociedad de Estadística e Investigación Operativa (SEIO)](https://www.seio.es/home/), the [Societat Catalana d’Estadística (SoCE)](https://soce.iec.cat/) and the [Association for the Advancement of Artificial Intelligence (AAAI)](https://aaai.org/).
+    design:
+      columns: '1'
   - block: resume-skills
     content:
       title: Skills & Hobbies
