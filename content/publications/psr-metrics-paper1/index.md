@@ -5,8 +5,6 @@ authors:
   - Daniel Fernández
   - Jordi Cortés Martínez
   - Cecilio Angulo
-date: "2026-01-12T00:00:00Z"
-publishDate: "2026-01-12T00:00:00Z"
 weight: 2
 publication_types: ["article"]
 publication: "Under review"
