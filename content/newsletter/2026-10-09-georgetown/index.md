@@ -1,5 +1,5 @@
 ---
-title: "Research stay at Georgetown University — in the GRBIO newsletter"
+title: "Research stay at Georgetown University: in the GRBIO newsletter"
 date: 2026-10-09
 summary: "In the GRBIO newsletter I wrote about my four-month research stay at Georgetown University (April – July 2026) with Joshua Snoke and Claire Bowen."
 tags: [newsletter]
