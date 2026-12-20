@@ -10,6 +10,9 @@ on:
     branches: ['main']
   # Allows you to run this workflow manually from the Actions tab on GitHub
   workflow_dispatch:
+  # Rebuild once a day so CV changes pushed from Overleaf (repo abhNora/nora-cv) appear on the site
+  schedule:
+    - cron: '17 5 * * *'
 
 # Provide permission to clone the repo and deploy it to GitHub Pages
 permissions:
@@ -80,6 +83,37 @@ jobs:
     - name: Setup Pages
       id: pages
       uses: actions/configure-pages@v5
+
+      # Academic CV: compile the public Overleaf repo abhNora/nora-cv and use it as uploads/resume.pdf.
+      # If anything fails, the site still builds with the PDF already in the repository.
+    - name: Checkout CV (Overleaf)
+      id: cv_checkout
+      continue-on-error: true
+      uses: actions/checkout@v4
+      with:
+        repository: abhNora/nora-cv
+        path: cv-src
+
+    - name: Compile CV
+      id: cv_compile
+      if: steps.cv_checkout.outcome == 'success'
+      continue-on-error: true
+      uses: xu-cheng/latex-action@v3
+      with:
+        root_file: main.tex
+        working_directory: cv-src
+        latexmk_use_xelatex: true
+
+    - name: Use compiled CV
+      if: steps.cv_compile.outcome == 'success'
+      run: |
+        cp cv-src/main.pdf static/uploads/resume.pdf
+        rm -rf cv-src
+        echo "CV updated from Overleaf"
+
+    - name: Remove CV sources
+      if: always()
+      run: rm -rf cv-src
 
     - name: Build with Hugo
       env:
