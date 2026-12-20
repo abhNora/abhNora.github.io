@@ -117,6 +117,7 @@ sections:
           - events
           - attended
           - newsletter
+          - updates
           - personal-projects
           - projects
       sort_by: Date

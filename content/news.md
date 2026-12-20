@@ -18,7 +18,7 @@ sections:
           - events
           - attended
           - newsletter
-          - publications
+          - updates
           - personal-projects
           - projects
       sort_by: Date
