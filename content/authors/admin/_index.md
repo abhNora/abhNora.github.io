@@ -34,8 +34,8 @@ organizations:
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'mailto:nora.amama@upc.edu'
-    label: E-mail Me
+    url: 'mailto:nora.amama@upc.edu?subject=Hello%20Nora'
+    label: 'E-mail me: nora.amama@upc.edu'
   - icon: brands/github
     url: https://github.com/abhNora
   - icon: brands/linkedin
@@ -46,6 +46,8 @@ profiles:
 interests:
   - Synthetic Data Generation and Validation
   - Statistics
+  - Data Privacy
+  - AI Governance
   - Machine Learning and Applied AI
   - Research Communication
 
@@ -56,7 +58,7 @@ education:
     date_start: 2024-05-01
     date_end: 2027-09-01
     summary: |
-      Thesis on _Statistical Assessment of Synthetic Data Validation Process_. Supervised by Prof. Daniel Fernández Martínez and Prof. Jordi Cortés Martínez.
+      Thesis on _Statistical Assessment of Synthetic Data Validation Process_. Supervised by Prof. Daniel Fernández Martínez and Prof. Jordi Cortés Martínez. Working towards the International PhD mention (research stay at Georgetown University, 2026).
   - area: Master in Statistics and Operations Research (MESIO)
     institution: Universitat Politècnica de Catalunya - Universitat de Barcelona (UPC - UB)
     icon: ""
